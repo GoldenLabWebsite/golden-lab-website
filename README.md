@@ -29,7 +29,8 @@ docs/                <- the generated, ready-to-publish site (do not hand-edit)
    - New publication → add an entry to `publications.yaml`.
    - New/departing lab member → edit `people.yaml`.
    - New announcement → add an entry to the top of `news.yaml`.
-2. Rebuild:
+2. Rebuild (first time on a machine: `pip install -r requirements.txt`; on
+   Windows use `py` in place of `python3`):
    ```
    cd site
    python3 build.py
