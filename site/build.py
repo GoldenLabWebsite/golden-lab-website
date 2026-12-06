@@ -39,7 +39,11 @@ def main():
     for i, p in enumerate(pubs_raw):
         p["num"] = total - i
         # Stable per-entry anchor for deep-linking (e.g. from the cover gallery).
-        if p.get("pdf"):
+        # An explicit `anchor:` in the YAML wins, so an entry without a PDF yet
+        # still gets a link that won't shift as new papers are added.
+        if p.get("anchor"):
+            pass
+        elif p.get("pdf"):
             p["anchor"] = "pub-" + p["pdf"].rsplit("/", 1)[-1].rsplit(".", 1)[0]
         else:
             p["anchor"] = f"pub-{p['num']}"

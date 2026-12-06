@@ -1,5 +1,15 @@
 publications:
 - year: 2026
+  authors: Neiswanger C, Schneider KN, MacMillen LK, Murry AD, Szelenyi ER, Navarrete J, Nota MHC, Lazaro H, Shin CC, Zhang JJQ, Apley EA, Zhang Y, Diaz C, Goodwin NL, Jin M, Nilsson SRO, Ishii KK, Stuber GD, Bruchas MR, Golden SA*, Heshmati M*.
+  title: Brain-wide activity mapping distinguishes subcortical recruitment in isoflurane and wakefulness states.
+  journal: J Neurosci.
+  detail: 2026 Dec 4:e1173262026.
+  doi: 10.1523/JNEUROSCI.1173-26.2026
+  # No PDF yet (proofed manuscript not out). When it is, save it as
+  # static/files/pubs/neiswanger-2026-jneurosci.pdf so the anchor stays the same.
+  anchor: pub-neiswanger-2026-jneurosci
+  abstract: Despite the critical use of general anesthesia, the neural circuitry underlying anesthesia state transitions into wakefulness remain poorly defined. Here, we map whole brain neural activity at the cellular resolution using Fos immunolabeling, intact brain tissue clearing, and light-sheet microscopy during a state of sustained low-dose 0.3% isoflurane anesthesia after the recovery of righting reflex (RORR), a behavioral proxy for return of consciousness, in male and female mice. In contrast to wakefulness, the post-RORR isoflurane state exhibits selective activation of discrete subcortical nuclei. This pattern of activity includes both previously implicated arousal-related regions and lesser-studied structures linked to respiratory, autonomic, interoceptive, and cerebellar function. By comparing the post-RORR isoflurane state to two behaviorally distinct wakeful control states, we find that control state selection substantially shapes the interpretation of whole-brain activity maps. This establishes dual-state comparisons as a broadly useful strategy for state-dependent circuit mapping. Functional network analysis further elucidates candidate central regions that strongly covary together in the post-RORR isoflurane state, with the most integrated region being the ventral orbital cortex. This approach allows for targeted causal investigation, linking brain-wide circuit discovery with future hypothesis-driven mechanistic interrogation. Together, these results reveal that the post-RORR isoflurane state recruits selective subcortical circuitry rather than engaging broad global reactivation toward wakefulness.
+- year: 2026
   authors: Lurbur M, Iyer V, Just R, Coffey KR*, Golden SA*.
   title: 'Detail: species-agnostic, generalizable animal behavior analysis using foundation model embeddings.'
   journal: bioRxiv.

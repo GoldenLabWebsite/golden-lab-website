@@ -1,4 +1,13 @@
 news:
+  - date: "2026-12-04"
+    title: "Carlie Neiswanger's paper is published in The Journal of Neuroscience!"
+    body: >
+      Congratulations to Carlie Neiswanger and team on the publication of their paper, "Brain-wide
+      activity mapping distinguishes subcortical recruitment in isoflurane and wakefulness states,"
+      in The Journal of Neuroscience! This work is a collaboration between the Heshmati and Golden
+      labs, led by the Heshmati lab. Thank you to all who contributed!
+    link: "publications.html#pub-neiswanger-2026-jneurosci"
+    link_label: "View on Publications page"
   - date: "2026-11-25"
     title: "Detail, our new species-agnostic behavior analysis software, now has its own page!"
     body: >
